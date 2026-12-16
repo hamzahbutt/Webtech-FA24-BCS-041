@@ -38,3 +38,19 @@ function addToCart(product, qty = 1) {
 
 // Run once when the page opens, so the number is correct right away
 updateBadge();
+
+// Change the quantity of one product (change is +1 or -1)
+function changeQty(id, change) {
+  cart = cart
+    .map(item => item.id === id ? { ...item, qty: item.qty + change } : item)
+    .filter(item => item.qty > 0);
+  saveCart();
+  updateBadge();
+}
+
+// Remove one product completely
+function removeFromCart(id) {
+  cart = cart.filter(item => item.id !== id);
+  saveCart();
+  updateBadge();
+}
