@@ -494,12 +494,9 @@ body.overlay .cart-badge {
 .co-form .form-control,
 .co-form .form-select { border-radius: 8px; }
 
-/* Errors appear only after the user has touched the field */
+/* Errors appear when our JavaScript adds the "is-invalid" class */
 .co-form .msg { display: none; margin-top: 0.25rem; font-size: 0.78rem; color: #d00; }
-.co-form input:user-invalid,
-.co-form select:user-invalid { border-color: #d00; }
-.co-form input:user-invalid ~ .msg,
-.co-form select:user-invalid ~ .msg { display: block; }
+.co-form .is-invalid ~ .msg { display: block; }
 
 /* Order summary */
 .sum-item { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem; }
