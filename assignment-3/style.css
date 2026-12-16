@@ -460,3 +460,86 @@ body.overlay .cart-badge {
   margin-bottom: 0.5rem;
   font-size: 0.8rem;
 }
+
+/* ---------- Product page ---------- */
+.thumb { cursor: pointer; }
+
+/* ---------- Assignment 3: checkout page ---------- */
+.co-header { background: #fff; border-bottom: 1px solid #ddd; }
+.co-header-inner {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 1rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Phones: one column, summary on top */
+.co-layout { display: grid; grid-template-columns: 1fr; }
+.co-right { order: -1; background: #f5f5f5; border-bottom: 1px solid #ddd; }
+.co-inner { max-width: 560px; margin: 0 auto; padding: 1.5rem; }
+
+/* Desktop: form on the left, grey summary on the right */
+@media (min-width: 900px) {
+  .co-layout { grid-template-columns: 1.1fr 1fr; min-height: calc(100vh - 70px); }
+  .co-right { order: 0; border-bottom: 0; border-left: 1px solid #ddd; }
+  .co-left .co-inner  { margin: 0 0 0 auto; padding: 2.5rem 3rem 3rem 1.5rem; }
+  .co-right .co-inner { margin: 0 auto 0 0; padding: 2.5rem 1.5rem 3rem 3rem; }
+}
+
+/* Form look */
+.co-form legend { font-size: 1.25rem; font-weight: 600; margin: 1.5rem 0 0.75rem; }
+.co-form .form-floating { margin-bottom: 0.75rem; }
+.co-form .form-control,
+.co-form .form-select { border-radius: 8px; }
+
+/* Errors appear only after the user has touched the field */
+.co-form .msg { display: none; margin-top: 0.25rem; font-size: 0.78rem; color: #d00; }
+.co-form input:user-invalid,
+.co-form select:user-invalid { border-color: #d00; }
+.co-form input:user-invalid ~ .msg,
+.co-form select:user-invalid ~ .msg { display: block; }
+
+/* Order summary */
+.sum-item { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem; }
+.sum-img {
+  position: relative;
+  width: 64px;
+  height: 64px;
+  flex: none;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: var(--tint);
+}
+.sum-img img { width: 100%; height: 100%; object-fit: cover; border-radius: 8px; }
+.sum-qty {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  min-width: 22px;
+  height: 22px;
+  border-radius: 11px;
+  background: var(--ink);
+  color: #fff;
+  font-size: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.sum-info  { flex: 1; font-size: 0.9rem; }
+.sum-price { font-size: 0.9rem; white-space: nowrap; }
+
+.gift { display: flex; gap: 0.5rem; margin: 1.25rem 0; }
+.gift .form-control { border-radius: 8px; }
+
+.sum-row { display: flex; justify-content: space-between; font-size: 0.9rem; margin-bottom: 0.4rem; }
+.sum-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-top: 1rem;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+.sum-total small { margin-right: 0.4rem; font-size: 0.75rem; font-weight: 400; color: #777; }

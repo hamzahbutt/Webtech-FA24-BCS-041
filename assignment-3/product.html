@@ -45,7 +45,7 @@
           </svg>
         </a>
 
-        <a href="#" class="position-relative" aria-label="Cart">
+        <a href="cart.html" class="position-relative" aria-label="Cart">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
             <path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>
           </svg>
@@ -57,68 +57,60 @@
   </nav>
 
 
-  <!-- ===== PRODUCT DETAILS ===== -->
   <main class="container-fluid px-3 px-lg-5 mt-4">
 
-    <nav class="small mb-3">
-      <a href="index.html">Home</a> / <a href="index.html">Men</a> / Barrel Fit Jeans
-    </nav>
+  <nav class="small mb-3">
+    <a href="index.html">Home</a> / <a href="index.html">Men</a> / <span id="crumb">Product</span>
+  </nav>
 
-    <div class="row g-4 g-lg-5">
+  <div class="row g-4 g-lg-5" id="product-area">
 
-      <!-- Images -->
-      <div class="col-12 col-md-6">
-        <div class="img-wrap"><img src="images/p1.jpg" alt="Barrel Fit Jeans"></div>
-
-        <div class="row g-2 mt-1">
-          <div class="col-3"><div class="img-wrap"><img src="images/p1.jpg" alt="View 1"></div></div>
-          <div class="col-3"><div class="img-wrap"><img src="images/p2.jpg" alt="View 2"></div></div>
-          <div class="col-3"><div class="img-wrap"><img src="images/p3.jpg" alt="View 3"></div></div>
-          <div class="col-3"><div class="img-wrap"><img src="images/p4.jpg" alt="View 4"></div></div>
-        </div>
-      </div>
-
-      <!-- Info -->
-      <div class="col-12 col-md-6">
-        <h1 class="h4">BARREL FIT JEANS</h1>
-        <p class="p-meta">BARREL FIT | MEN</p>
-        <p class="fs-4 fw-bold">PKR 7,490</p>
-
-        <p class="text-secondary">
-          A relaxed barrel-leg silhouette in rigid cotton denim with a light vintage wash.
-          Mid rise, roomy through the thigh and tapered at the hem.
-        </p>
-
-        <p class="fw-semibold mb-1">Colour</p>
-        <div class="mb-3"><span class="swatch navy"></span><span class="swatch slate"></span></div>
-
-        <p class="fw-semibold mb-1">Size</p>
-        <div class="d-flex flex-wrap gap-2 mb-3">
-          <button class="btn btn-outline-dark rounded-0 size-btn">30</button>
-          <button class="btn btn-outline-dark rounded-0 size-btn">32</button>
-          <button class="btn btn-outline-dark rounded-0 size-btn">34</button>
-          <button class="btn btn-outline-dark rounded-0 size-btn">36</button>
-        </div>
-
-        <p class="fw-semibold mb-1">Quantity</p>
-        <div class="d-flex flex-column flex-sm-row gap-3">
-          <div class="input-group qty">
-            <button class="btn btn-outline-dark rounded-0">-</button>
-            <input type="number" class="form-control text-center" value="1" min="1">
-            <button class="btn btn-outline-dark rounded-0">+</button>
-          </div>
-          <button class="btn btn-dark rounded-0 flex-grow-1 py-2">ADD TO CART</button>
-        </div>
-
-        <ul class="small text-secondary mt-4 ps-3">
-          <li>100% cotton denim</li>
-          <li>Machine wash cold, inside out</li>
-          <li>Exchange within 14 days</li>
-        </ul>
-      </div>
-
+    <!-- Images -->
+    <div class="col-12 col-md-6">
+      <div class="img-wrap"><img id="main-img" alt=""></div>
+      <div class="row g-2 mt-1" id="thumbs"></div>
     </div>
-  </main>
+
+    <!-- Info -->
+    <div class="col-12 col-md-6">
+      <h1 class="h4" id="p-title">Loading...</h1>
+      <p class="p-meta" id="p-meta"></p>
+      <p class="fs-4 fw-bold" id="p-price"></p>
+
+      <p class="text-secondary">
+        Part of our new season range. Made from quality fabric with a comfortable fit for everyday wear.
+      </p>
+
+      <p class="fw-semibold mb-1">Colour</p>
+      <div class="mb-3"><span class="swatch navy"></span><span class="swatch slate"></span></div>
+
+      <p class="fw-semibold mb-1">Size</p>
+      <div class="d-flex flex-wrap gap-2 mb-3" id="sizes">
+        <button type="button" class="btn btn-outline-dark rounded-0 size-btn">30</button>
+        <button type="button" class="btn btn-outline-dark rounded-0 size-btn">32</button>
+        <button type="button" class="btn btn-outline-dark rounded-0 size-btn">34</button>
+        <button type="button" class="btn btn-outline-dark rounded-0 size-btn">36</button>
+      </div>
+
+      <p class="fw-semibold mb-1">Quantity</p>
+      <div class="d-flex flex-column flex-sm-row gap-3">
+        <div class="input-group qty">
+          <button type="button" class="btn btn-outline-dark rounded-0" id="qty-minus">-</button>
+          <input type="number" class="form-control text-center" id="qty" value="1" min="1">
+          <button type="button" class="btn btn-outline-dark rounded-0" id="qty-plus">+</button>
+        </div>
+        <button type="button" class="btn btn-dark rounded-0 flex-grow-1 py-2" id="add-to-cart">ADD TO CART</button>
+      </div>
+
+      <ul class="small text-secondary mt-4 ps-3">
+        <li>Premium quality fabric</li>
+        <li>Machine wash cold, inside out</li>
+        <li>Exchange within 14 days</li>
+      </ul>
+    </div>
+
+  </div>
+</main>
 
 
   <!-- ===== NEWSLETTER ===== -->
@@ -172,5 +164,7 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="cart.js"></script>
+  <script src="product.js"></script>
 </body>
 </html>
