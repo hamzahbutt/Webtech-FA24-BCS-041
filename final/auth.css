@@ -1,0 +1,15 @@
+/* Styles for login.html and register.html only */
+.auth-box {
+  max-width: 420px;
+  margin: 3rem auto;
+  padding: 0 1.5rem;
+}
+
+.auth-box h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.auth-box .form-floating { margin-bottom: 0.75rem; }
+.auth-box .form-control { border-radius: 8px; }
